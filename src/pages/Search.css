@@ -1,0 +1,19 @@
+.search-page {
+  padding: 30px 20px;
+  min-height: 60vh;
+}
+
+.search-header {
+  margin-bottom: 30px;
+}
+
+.search-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .search-header h1 {
+    font-size: 24px;
+  }
+}
